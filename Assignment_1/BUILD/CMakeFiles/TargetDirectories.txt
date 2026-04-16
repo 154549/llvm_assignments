@@ -1,0 +1,9 @@
+/home/enrik/coding_project/llvm_assignments/Assignment_1/BUILD/CMakeFiles/intrinsics_gen.dir
+/home/enrik/coding_project/llvm_assignments/Assignment_1/BUILD/CMakeFiles/omp_gen.dir
+/home/enrik/coding_project/llvm_assignments/Assignment_1/BUILD/CMakeFiles/acc_gen.dir
+/home/enrik/coding_project/llvm_assignments/Assignment_1/BUILD/CMakeFiles/ARMTargetParserTableGen.dir
+/home/enrik/coding_project/llvm_assignments/Assignment_1/BUILD/CMakeFiles/AArch64TargetParserTableGen.dir
+/home/enrik/coding_project/llvm_assignments/Assignment_1/BUILD/CMakeFiles/RISCVTargetParserTableGen.dir
+/home/enrik/coding_project/llvm_assignments/Assignment_1/BUILD/CMakeFiles/LocalOpts.dir
+/home/enrik/coding_project/llvm_assignments/Assignment_1/BUILD/CMakeFiles/edit_cache.dir
+/home/enrik/coding_project/llvm_assignments/Assignment_1/BUILD/CMakeFiles/rebuild_cache.dir
